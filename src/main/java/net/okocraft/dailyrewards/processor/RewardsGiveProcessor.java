@@ -1,10 +1,10 @@
 package net.okocraft.dailyrewards.processor;
 
-import net.okocraft.dailyrewards.lang.Replacer;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 import net.okocraft.dailyrewards.DailyRewards;
 import net.okocraft.dailyrewards.lang.DefaultMessage;
 import net.okocraft.dailyrewards.lang.Placeholders;
+import net.okocraft.dailyrewards.lang.Replacer;
 import net.okocraft.dailyrewards.reward.Reward;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.NotNull;
